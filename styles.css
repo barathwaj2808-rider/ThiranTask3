@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #061322;
+  color: #111827;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.crud-card {
+  width: min(100%, 620px);
+  min-height: 460px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px 32px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+.crud-form {
+  margin-bottom: 24px;
+}
+
+.input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-row input {
+  flex: 1 1 180px;
+  font-family: inherit;
+  font-size: 0.98rem;
+  padding: 9px 12px;
+  border: 1.5px solid #4b5563;
+  border-radius: 6px;
+  color: #111827;
+  background: #ffffff;
+}
+
+.input-row input:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid #e29b22;
+  outline-offset: 2px;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  border: 1.5px solid #1f2937;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.btn-green {
+  background: #3d7a36;
+}
+
+.btn-green:hover {
+  background: #32662c;
+}
+
+.btn-blue {
+  background: #0d21d8;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+}
+
+.btn-blue:hover {
+  background: #0a19a8;
+}
+
+.btn-red {
+  background: #c93b42;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+}
+
+.btn-red:hover {
+  background: #a82e34;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.crud-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.crud-table th,
+.crud-table td {
+  padding: 8px 10px;
+  font-size: 1rem;
+}
+
+.crud-table th {
+  font-weight: 700;
+  color: #111827;
+}
+
+.action-cell {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6b7280;
+  margin: 24px 0 0;
+}
+
+@media (max-width: 520px) {
+  .crud-card {
+    padding: 20px 16px;
+  }
+}

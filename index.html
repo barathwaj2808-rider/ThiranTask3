@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crud Operation</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="crud-card">
+    <form id="crud-form" class="crud-form" novalidate>
+      <div class="input-row">
+        <label for="name-input" class="sr-only">Name</label>
+        <input id="name-input" type="text" placeholder="Enter Name" autocomplete="name" required>
+
+        <label for="email-input" class="sr-only">Email</label>
+        <input id="email-input" type="email" placeholder="Enter Email" autocomplete="email" required>
+
+        <button type="submit" id="submit-btn" class="btn btn-green">Add +</button>
+      </div>
+    </form>
+
+    <div class="table-wrap">
+      <table class="crud-table" aria-label="User records">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="crud-tbody"></tbody>
+      </table>
+      <p id="empty-state" class="empty-state" hidden>No records added yet.</p>
+    </div>
+  </main>
+</body>
+</html>
